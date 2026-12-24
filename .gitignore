@@ -1,0 +1,23 @@
+@'
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Models and runtime data
+data/models/
+*.db
+*.sqlite*
+logs/
+*.log
+
+# Temporary audio
+*.mp3
+*.wav
+'@ | Add-Content .gitignore
